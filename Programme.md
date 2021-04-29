@@ -4,6 +4,12 @@ folgende inhaltlich verschiedene *Programme* sind geplant:
 
 Kaffehauskultur in Wien
 
-## Kaffe
+## Kaffee
 
 "das schwarze Gold"
+
+## Kafferöster
+
+ * Selbströster
+
+## Baristas
