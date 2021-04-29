@@ -1,6 +1,6 @@
 folgende inhaltlich verschiedene *Programme* sind geplant:
 
-## Kaffehau
+## Kaffehaus
 
 Kaffehauskultur in Wien
 
