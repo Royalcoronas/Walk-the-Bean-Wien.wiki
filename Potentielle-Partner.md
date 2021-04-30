@@ -10,4 +10,5 @@
   * [Alvorada Kaffee](http://alvorada.wien/)
   * [Coffee Circle](https://www.coffeecircle.at/)
   * [Mocca Brasil](https://www.brasil.at/site/home)
+  * [Wiener Rösthaus](https://www.wienerroesthaus.at/)
   * Lokale und internationale Kaffeemarken (Alvorada, Illy, Hausbrandt etc...)
