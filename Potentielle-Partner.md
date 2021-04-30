@@ -13,3 +13,8 @@
   * [Wiener Rösthaus](https://www.wienerroesthaus.at/)
   * Lokale und internationale Kaffeemarken (Alvorada, Illy, Hausbrandt etc...)
 * [Wien Info](https://www.wien.info/de/einkaufen-essen-trinken/cafes)
+
+
+map: https://www.google.com/maps/d/edit?mid=1FiPgi0ctr9-ZISW6IIl_0zvV3L6jpune&usp=sharing
+
+<iframe src="https://www.google.com/maps/d/embed?mid=1FiPgi0ctr9-ZISW6IIl_0zvV3L6jpune" width="640" height="480"></iframe>
