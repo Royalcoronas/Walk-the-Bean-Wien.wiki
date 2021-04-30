@@ -12,3 +12,4 @@
   * [Mocca Brasil](https://www.brasil.at/site/home)
   * [Wiener Rösthaus](https://www.wienerroesthaus.at/)
   * Lokale und internationale Kaffeemarken (Alvorada, Illy, Hausbrandt etc...)
+* [Wien Info](https://www.wien.info/de/einkaufen-essen-trinken/cafes)
